@@ -19,6 +19,18 @@ Nightly Builds
 Automated, untested builds of ares are available for Windows and macOS as a [pre-release](https://github.com/ares-emulator/ares/releases/tag/nightly). 
 Only the latest nightly build is kept.
 
+## Requirements
+
+### Requirements to run the application
+
+- The [LaserActive fork release](https://github.com/JDawgTechie/ares/releases/latest) is for Windows 10 or later on an x64 PC.
+- For LaserActive playback, supply your own BIOS for the Sega Mega-LD or NEC LD-ROM² PAC and a compatible `.mmi` or `.mjmmi` disc image.
+
+### Requirements to build the application
+
+- For the Windows Visual Studio presets in this fork, install **Visual Studio 2026** with the **Desktop development with C++** workload, a Windows SDK, and [CMake 4.2 or later](https://cmake.org/cmake/help/latest/generator/Visual%20Studio%2018%202026.html). Install the LLVM/Clang tools if you select a ClangCL preset.
+- The Windows build downloads its prebuilt dependencies during configuration. Build instructions for other platforms are linked below.
+
 Building ares
 -------------
 
